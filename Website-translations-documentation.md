@@ -307,9 +307,9 @@ It is all happening in the Github Actions workflow file. In the file there are 2
 
 This workflow can be triggered in three ways.  
 
-1. By pushing tag to core repository (it will signal to website repository by repository dispatch event)
+1\. By pushing tag to core repository (it will signal to website repository by repository dispatch event)
 
-2\. By pushing to main branche
+2\. By pushing to main branch
 
 3\. Manually from the "Github Actions" tab
 
